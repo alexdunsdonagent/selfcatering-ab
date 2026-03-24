@@ -1,0 +1,25 @@
+{
+  "code": "kmtr",
+  "name": "Meadow View Cottage",
+  "location": "Keswick, Cumbria, Lake District",
+  "sleeps": 6,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "rating": 4.8,
+  "price_from": 95,
+  "price_unit": "per night",
+  "features": [
+    "Dog friendly (max 2)",
+    "Log burner",
+    "Free WiFi",
+    "Private parking",
+    "Enclosed garden",
+    "Dishwasher",
+    "Washing machine",
+    "Smart TV"
+  ],
+  "description": "Beautifully restored 19th-century stone cottage nestled on the edge of Keswick, with stunning views across Derwentwater and the surrounding fells. Recently refurbished to a high standard, the cottage blends original character — exposed beams, stone fireplaces — with modern comforts including underfloor heating and a fully equipped kitchen. Perfectly placed for walking, cycling, and exploring the Lake District. Keswick town centre is a 10-minute walk.",
+  "provider": "Sykes Holiday Cottages",
+  "affiliate_url": "https://www.sykes.co.uk/cottage/meadow-view-12345",
+  "image_url": "https://placehold.co/1200x400/e8f5e9/2d7a3a?text=Meadow+View+Cottage"
+}

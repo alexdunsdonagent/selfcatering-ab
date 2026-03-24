@@ -1,0 +1,12 @@
+{
+  "name": "selfcatering-ab",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A/B test selfcatering.co.uk property pages — generate radical variants, let Google Ads split and measure",
+  "scripts": {
+    "generate": "node generate.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}
